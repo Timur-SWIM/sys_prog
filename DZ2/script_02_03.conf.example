@@ -1,0 +1,8 @@
+# Конфигурация для script_02_03.sh
+# Путь назначения не должен быть вложен в src_dir.
+src_dir=/path/to/source
+dst_dir=/path/to/archives
+max_backups=5
+
+# oldest — удалять самые старые архивы; newest — самые новые.
+policy=oldest

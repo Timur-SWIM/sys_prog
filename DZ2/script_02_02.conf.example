@@ -1,0 +1,6 @@
+# Конфигурация для script_02_02.sh
+# Для реального файла с паролем установите: chmod 600 script_02_02.conf
+version=1
+mode=password
+username=alice
+password=CHANGE_ME
