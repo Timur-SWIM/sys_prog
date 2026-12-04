@@ -18,8 +18,7 @@
  *   5. --create не перезаписывает существующий файл (O_EXCL).
  *   6. --delete удаляет только обычные файлы (не каталоги, не симлинки).
  */
-
-#define _POSIX_C_SOURCE 200809L
+#define _XOPEN_SOURCE 700
 
 #include <errno.h>
 #include <fcntl.h>
